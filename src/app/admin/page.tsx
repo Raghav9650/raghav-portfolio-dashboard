@@ -373,8 +373,7 @@ export default function AdminPage() {
                 value={pin}
               />
               <p className="mt-2 text-xs text-white/45">
-                Demo credentials: <span className="text-white">965088</span>
-              </p>
+                Demo credentials: 1234</p>
               {loadError && (
                 <p className="mt-4 text-sm text-[#EF9156]" role="alert">
                   {loadError}
