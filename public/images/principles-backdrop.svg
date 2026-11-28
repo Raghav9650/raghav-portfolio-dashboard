@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#54271c" />
+      <stop offset=".24" stop-color="#211011" />
+      <stop offset=".56" stop-color="#09090c" />
+      <stop offset=".82" stop-color="#38190f" />
+      <stop offset="1" stop-color="#100a0a" />
+    </linearGradient>
+    <linearGradient id="top-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff0d1" />
+      <stop offset=".28" stop-color="#ffd59b" />
+      <stop offset=".6" stop-color="#f28a45" />
+      <stop offset="1" stop-color="#672419" />
+    </linearGradient>
+    <linearGradient id="bottom-light" x1="1" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#fff0cf" />
+      <stop offset=".3" stop-color="#ffd28b" />
+      <stop offset=".68" stop-color="#ed7b35" />
+      <stop offset="1" stop-color="#5a1d14" />
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#08080a" stop-opacity="0" />
+      <stop offset=".42" stop-color="#08080a" stop-opacity=".85" />
+      <stop offset=".7" stop-color="#09080a" stop-opacity=".95" />
+      <stop offset="1" stop-color="#08080a" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="top-glow">
+      <stop stop-color="#ffbf78" stop-opacity=".8" />
+      <stop offset="1" stop-color="#ed7136" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="bottom-glow">
+      <stop stop-color="#ffbd72" stop-opacity=".72" />
+      <stop offset="1" stop-color="#e66e2d" stop-opacity="0" />
+    </radialGradient>
+    <filter id="soften" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="28" />
+    </filter>
+    <filter id="fabric" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency=".72 .055" numOctaves="2" seed="17" result="grain" />
+      <feDisplacementMap in="SourceGraphic" in2="grain" scale="13" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+    <filter id="texture">
+      <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="2" seed="11" />
+      <feColorMatrix type="saturate" values="0" />
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 .12" />
+      </feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1600" height="1100" fill="url(#ground)" />
+  <ellipse cx="130" cy="115" rx="480" ry="370" fill="url(#top-glow)" filter="url(#soften)" />
+  <ellipse cx="1490" cy="920" rx="500" ry="370" fill="url(#bottom-glow)" filter="url(#soften)" />
+  <path d="M-170-120h365l430 390-126 132L-170 86z" fill="url(#top-light)" opacity=".72" filter="url(#soften)" />
+  <path d="M-130-100h255l422 385-94 95L-130 72z" fill="url(#top-light)" />
+  <path d="M265-100c174 197 224 327 371 493s202 368 304 707H470c-10-256-78-426-204-612C154 442 105 232 49-100z" fill="url(#fold)" filter="url(#fabric)" />
+  <path d="M763 1200h365l590-559v-260l-317 196-638 506z" fill="url(#bottom-light)" opacity=".72" filter="url(#soften)" />
+  <path d="M855 1200h260l485-460V520l-234 143-511 397z" fill="url(#bottom-light)" />
+  <path d="M1030-80c90 240 213 420 466 566 98 57 164 93 211 116v-409c-220-79-356-164-468-273z" fill="#060608" opacity=".42" filter="url(#fabric)" />
+  <path d="M-80 550c240-104 430-142 668-108" fill="none" stroke="#f29a56" stroke-opacity=".13" stroke-width="34" filter="url(#soften)" />
+  <rect width="1600" height="1100" fill="#fff" opacity=".18" filter="url(#texture)" />
+</svg>
