@@ -145,8 +145,8 @@ export default function AdminPage() {
 
   async function unlockDashboard(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (pin !== "1234") {
-      announce("error", "Incorrect demo PIN. Try 1234.");
+    if (pin !== "965088") {
+      announce("error", "Incorrect demo PIN. Try 965088.");
       return;
     }
     setBusy(true);
@@ -373,7 +373,7 @@ export default function AdminPage() {
                 value={pin}
               />
               <p className="mt-2 text-xs text-white/45">
-                Demo credentials: <span className="text-white">1234</span>
+                Demo credentials: <span className="text-white">965088</span>
               </p>
               {loadError && (
                 <p className="mt-4 text-sm text-[#EF9156]" role="alert">

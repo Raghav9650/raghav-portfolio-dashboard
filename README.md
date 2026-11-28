@@ -82,7 +82,7 @@ npm run build
 
 ## Admin demo credentials
 
-- **PIN:** `1234`
+- **PIN:** `965088`
 - Enter the PIN on `/admin`, then use the tabs to edit profile and achievements, projects, and skills.
 
 The PIN is only a client-side demonstration gate. It is not authentication: anyone who can reach the API can call its mutation routes directly. Do not expose this demo implementation as an admin system for private or production data without adding server-side authentication, authorization, CSRF protections, and appropriate request throttling.
