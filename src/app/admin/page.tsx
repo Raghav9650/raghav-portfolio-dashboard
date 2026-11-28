@@ -146,7 +146,7 @@ export default function AdminPage() {
   async function unlockDashboard(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (pin !== "965088") {
-      announce("error", "Incorrect demo PIN. Try 965088.");
+      announce("error", "Invalid admin PIN. Access denied.");
       return;
     }
     setBusy(true);
